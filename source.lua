@@ -7,6 +7,8 @@
 	iRay   | Programming
 	Max    | Programming
 	Damian | Programming
+    Unofficial | Customized
+    Full credit to: SiriusSoftwareLtd
 
 ]]
 
